@@ -16,11 +16,11 @@ import clsx from 'clsx';
 const links = [
   { name: 'Home', href: '/dashboard', icon: HomeIcon },
   {
-    name: 'Invoices',
-    href: '/dashboard/invoices',
+    name: 'My Plans',
+    href: '/dashboard/plans',
     icon: DocumentDuplicateIcon,
   },
-  { name: 'Customers', href: '/dashboard/customers', icon: UserGroupIcon },
+  { name: 'Rewards', href: '/dashboard/reqards', icon: UserGroupIcon },
 ];
 
 export default function NavLinks() {
