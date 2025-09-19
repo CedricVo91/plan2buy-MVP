@@ -20,7 +20,7 @@ const links = [
     href: '/dashboard/plans',
     icon: DocumentDuplicateIcon,
   },
-  { name: 'Rewards', href: '/dashboard/reqards', icon: UserGroupIcon },
+  { name: 'Rewards', href: '/dashboard/rewards', icon: UserGroupIcon },
 ];
 
 export default function NavLinks() {
