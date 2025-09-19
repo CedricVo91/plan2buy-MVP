@@ -1,4 +1,5 @@
 {
+  "name": "plan2buy-mvp",
   "private": true,
   "scripts": {
     "build": "next build",
